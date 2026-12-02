@@ -6,7 +6,7 @@
     <title>Arthur F. Rossignol</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&display=swap" rel="stylesheet">
     <style>
         :root {
             --primary: #0f3a4a;       /* deep ocean teal */
@@ -20,6 +20,10 @@
             --border: #c9d8da;
         }
 
+        html {
+            font-size: 17.5px;
+        }
+
         * {
             margin: 0;
             padding: 0;
@@ -27,12 +31,12 @@
         }
 
         body {
-            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            font-family: 'EB Garamond', Garamond, 'Times New Roman', serif;
             background: var(--bg);
             color: var(--text);
             line-height: 1.7;
             overflow-x: hidden;
-            font-feature-settings: 'ss01', 'cv02', 'cv11';
+            font-feature-settings: 'kern', 'liga', 'onum';
         }
 
         /* French academic convention: surnames with a full capital initial
@@ -181,7 +185,7 @@
         }
 
         h1 {
-            font-family: 'Inter', sans-serif;
+            font-family: 'EB Garamond', Garamond, serif;
             font-size: 2.4rem;
             font-weight: 600;
             margin-bottom: 0.4rem;
@@ -246,7 +250,7 @@
             cursor: pointer;
             position: relative;
             transition: all 0.3s ease;
-            font-family: 'Inter', sans-serif;
+            font-family: 'EB Garamond', Garamond, serif;
             letter-spacing: 0.01em;
         }
 
@@ -328,7 +332,7 @@
         }
 
         .profile-details h2 {
-            font-family: 'Inter', sans-serif;
+            font-family: 'EB Garamond', Garamond, serif;
             font-size: 1.35rem;
             font-weight: 600;
             letter-spacing: -0.015em;
@@ -364,7 +368,7 @@
         }
 
         .contact-info h3 {
-            font-family: 'Inter', sans-serif;
+            font-family: 'EB Garamond', Garamond, serif;
             font-size: 0.82rem;
             font-weight: 600;
             text-transform: uppercase;
@@ -386,7 +390,7 @@
         }
 
         .affiliations h3 {
-            font-family: 'Inter', sans-serif;
+            font-family: 'EB Garamond', Garamond, serif;
             font-size: 0.82rem;
             font-weight: 600;
             text-transform: uppercase;
@@ -536,7 +540,7 @@
         }
 
         .cv-section h2 {
-            font-family: 'Inter', sans-serif;
+            font-family: 'EB Garamond', Garamond, serif;
             font-size: 1.85rem;
             font-weight: 600;
             letter-spacing: -0.02em;
@@ -548,7 +552,7 @@
         }
 
         .cv-section h3 {
-            font-family: 'Inter', sans-serif;
+            font-family: 'EB Garamond', Garamond, serif;
             font-size: 1rem;
             font-weight: 600;
             color: var(--accent);
@@ -651,7 +655,7 @@
         }
 
         .pub-title {
-            font-family: 'Inter', sans-serif;
+            font-family: 'EB Garamond', Garamond, serif;
             font-size: 1rem;
             font-weight: 600;
             color: var(--primary);
@@ -742,7 +746,7 @@
         }
 
         .research-card h3 {
-            font-family: 'Inter', sans-serif;
+            font-family: 'EB Garamond', Garamond, serif;
             font-size: 1.05rem;
             font-weight: 600;
             color: var(--primary);
@@ -832,11 +836,11 @@
                 <a href="mailto:arthur.f.rossignol@gmail.com" class="social-link" aria-label="Email" title="Send email">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="M3 6.5l9 6.5 9-6.5"/></svg>
                 </a>
-                <a href="https://github.com/arthur-f-rossignol" class="social-link" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub">
-                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.4 3-.405 1.02.005 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
-                </a>
                 <a href="https://orcid.org/0009-0000-1494-377X" class="social-link" target="_blank" rel="noopener" aria-label="ORCID" title="ORCID">
                     <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.372 0 0 5.372 0 12s5.372 12 12 12 12-5.372 12-12S18.628 0 12 0zM7.369 4.378c.525 0 .947.431.947.947 0 .525-.422.947-.947.947a.95.95 0 01-.947-.947c0-.525.422-.947.947-.947zm-.722 3.038h1.444v10.041H6.647V7.416zm3.562 0h3.9c3.712 0 5.344 2.653 5.344 5.025 0 2.578-2.016 5.025-5.325 5.025h-3.919V7.416zm1.444 1.303v7.444h2.297c3.272 0 4.022-2.484 4.022-3.722 0-2.016-1.284-3.722-4.097-3.722h-2.222z"/></svg>
+                </a>
+                <a href="https://github.com/arthur-f-rossignol" class="social-link" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub">
+                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.4 3-.405 1.02.005 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
                 </a>
                 <a href="https://scholar.google.com/citations?user=vL0TiSoAAAAJ&amp;hl=fr" class="social-link" target="_blank" rel="noopener" aria-label="Google Scholar" title="Google Scholar">
                     <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/></svg>
@@ -869,6 +873,7 @@
             <button class="tab-btn" data-tab="publications">Publications</button>
             <button class="tab-btn" data-tab="communications">Communications</button>
             <button class="tab-btn" data-tab="packages">Packages</button>
+            <button class="tab-btn" data-tab="teaching">Teaching</button>
             <button class="tab-btn" data-tab="cv">CV</button>
             <button class="tab-btn" data-tab="blog">Blog</button>
         </div>
@@ -1034,7 +1039,7 @@
                 </div>
                 <div class="cv-entry">
                     <div class="cv-entry-title">Journal Reviewer</div>
-                    <div class="cv-entry-org">PCI Ecology · Journal of Applied Ecology · Ecological Applications</div>
+                    <div class="cv-entry-org">PCI Ecology (2) · Journal of Applied Ecology (2) · Ecological Applications (1)</div>
                     <div class="cv-entry-date">2024 – …</div>
                 </div>
             </div>
@@ -1054,14 +1059,27 @@
 
                 <h3>Journal Articles</h3>
                 <div class="publication">
+                    <div class="pub-title">Addressing unobserved covariates in species distribution models: inferential impacts and mitigation via joint species distribution models</div>
+                    <div class="pub-authors"><strong>A. F. <span class="surname">Rossignol</span></strong>, F. <span class="surname">Gosselin</span></div>
+                    <div class="pub-venue">Proceedings of the National Academy of Sciences<span class="straight"> (PNAS)</span></div>
+                    <span class="pub-year">In press</span>
+                    <div class="pub-links">
+                        <a href="pdf/publications/Rossignol_%26_Gosselin_2026_Addressing_Missing_Covariates_in_Species_Distribution_Models_Inferential_Impacts_and_Mitigation_via_Joint_Species_Distribution_Models.pdf" class="pub-link" target="_blank" rel="noopener">[PDF]</a>
+                        <a href="https://doi.org/10.32942/X2RS9S" class="pub-link" target="_blank" rel="noopener">[Preprint]</a>
+                        <a href="peer-review/2026-pnas.pdf" class="pub-link" target="_blank" rel="noopener">[Peer-Review]</a>
+                        <a href="#" class="pub-link" target="_blank" rel="noopener">[Code]</a>
+                    </div>
+                </div>
+
+                <div class="publication">
                     <div class="pub-title">Resource competition between buoyancy-regulating and sinking phytoplankton species along a stratified water column</div>
                     <div class="pub-authors"><strong>A. F. <span class="surname">Rossignol</span></strong>, S. <span class="surname">Wollrab</span></div>
                     <div class="pub-venue">Oikos</div>
                     <span class="pub-year">2026</span>
                     <div class="pub-links">
-                        <a href="pdf/2026-oikos.pdf" class="pub-link" target="_blank" rel="noopener">[PDF]</a>
+                        <a href="pdf/publications/Rossignol_%26_Wollrab_2026_Resource_competition_between_buoyancy%E2%80%90regulating_and_sinking_phytoplankton_species_along_a_stratified_water_column.pdf" class="pub-link" target="_blank" rel="noopener">[PDF]</a>
                         <a href="https://doi.org/10.1101/2025.10.16.682797" class="pub-link" target="_blank" rel="noopener">[DOI]</a>
-                        <a href="peer-review/2026-oikos.pdf" class="pub-link" target="_blank" rel="noopener">[Peer-Review]</a>
+                        <a href="https://hal.science/hal-05840005v1" class="pub-link" target="_blank" rel="noopener">[HAL]</a>
                         <a href="#" class="pub-link" target="_blank" rel="noopener">[Code]</a>
                     </div>
                 </div>
@@ -1072,10 +1090,8 @@
                     <div class="pub-venue">Asian Journal of Organic Chemistry<span class="straight">, </span>15<span class="straight">(2), e70319</span></div>
                     <span class="pub-year">2026</span>
                     <div class="pub-links">
-                        <a href="https://aces.onlinelibrary.wiley.com/doi/pdf/10.1002/ajoc.70319" class="pub-link" target="_blank" rel="noopener">[PDF]</a>
+                        <a href="pdf/publications/Corbisiero_et_al_2026_Synthesis_of_Substituted_Cyclic_Amines_From_Protected_Amino_Acids_Using_Oxidative_Decarboxylation_and_Alkylation.pdf" class="pub-link" target="_blank" rel="noopener">[PDF]</a>
                         <a href="https://doi.org/10.1002/ajoc.70319" class="pub-link" target="_blank" rel="noopener">[DOI]</a>
-                        <a href="peer-review/2026-ajoc.pdf" class="pub-link" target="_blank" rel="noopener">[Peer-Review]</a>
-                        <a href="#" class="pub-link" target="_blank" rel="noopener">[Code]</a>
                     </div>
                 </div>
 
@@ -1085,10 +1101,8 @@
                     <div class="pub-venue">Angewandte Chemie<span class="straight">, </span>136<span class="straight">(44), e202411074</span></div>
                     <span class="pub-year">2024</span>
                     <div class="pub-links">
-                        <a href="pdf/2024-angew.pdf" class="pub-link" target="_blank" rel="noopener">[PDF]</a>
+                        <a href="pdf/publications/Calogero_et_al_2024_Stable_Meisenheimer_Complexes_as_Powerful_Photoreductants_Readily_Obtained_from_Aza-Hetero_Aromatic_Compounds.pdf" class="pub-link" target="_blank" rel="noopener">[PDF]</a>
                         <a href="https://doi.org/10.1002/ange.202411074" class="pub-link" target="_blank" rel="noopener">[DOI]</a>
-                        <a href="peer-review/2024-angew.pdf" class="pub-link" target="_blank" rel="noopener">[Peer-Review]</a>
-                        <a href="#" class="pub-link" target="_blank" rel="noopener">[Code]</a>
                     </div>
                 </div>
 
@@ -1098,10 +1112,8 @@
                     <div class="pub-venue">Revue Française de Géotechnique<span class="straight">, </span>179<span class="straight">(2)</span></div>
                     <span class="pub-year">2024</span>
                     <div class="pub-links">
-                        <a href="pdf/2024-rfg.pdf" class="pub-link" target="_blank" rel="noopener">[PDF]</a>
+                        <a href="pdf/publications/Rossignol_et_al_2024_Vers_une_nouvelle_approche_quantitative_pour_l_%C3%A9valuation_de_l_al%C3%A9a_de_chute_de_blocs.pdf" class="pub-link" target="_blank" rel="noopener">[PDF]</a>
                         <a href="https://doi.org/10.1051/geotech/2024016" class="pub-link" target="_blank" rel="noopener">[DOI]</a>
-                        <a href="peer-review/2024-rfg.pdf" class="pub-link" target="_blank" rel="noopener">[Peer-Review]</a>
-                        <a href="#" class="pub-link" target="_blank" rel="noopener">[Code]</a>
                     </div>
                 </div>
 
@@ -1142,13 +1154,13 @@
 
                 <h3>Preprints & Under Review</h3>
                 <div class="publication">
-                    <div class="pub-title">Addressing unobserved covariates in species distribution models: inferential impacts and mitigation via joint species distribution models</div>
-                    <div class="pub-authors"><strong>A. F. <span class="surname">Rossignol</span></strong>, F. <span class="surname">Gosselin</span></div>
-                    <div class="pub-venue">EcoEvoRxiv<span class="straight"> preprint</span></div>
+                    <div class="pub-title">A probabilistic theoretical framework to consistently assess rockfall hazards</div>
+                    <div class="pub-authors"><strong>A. F. <span class="surname">Rossignol</span></strong>, R. <span class="surname">Martin</span>, M. <span class="surname">Marchelli</span>, D. <span class="surname">Hantz</span>, N. <span class="surname">Eckert</span>, F. <span class="surname">Bourrier</span></div>
+                    <div class="pub-venue">HAL<span class="straight"> preprint</span></div>
                     <span class="pub-year">2026</span>
                     <div class="pub-links">
-                        <a href="pdf/2026-ecoevorxiv.pdf" class="pub-link" target="_blank" rel="noopener">[PDF]</a>
-                        <a href="https://doi.org/10.32942/X2RS9S" class="pub-link" target="_blank" rel="noopener">[DOI]</a>
+                        <a href="pdf/publications/Rossignol_et_al_2026_A_Probabilistic_Theoretical_Framework_to_Consistently_Assess_Rockfall_Hazard.pdf" class="pub-link" target="_blank" rel="noopener">[PDF]</a>
+                        <a href="https://hal.science/hal-05857977v1" class="pub-link" target="_blank" rel="noopener">[HAL]</a>
                         <a href="#" class="pub-link" target="_blank" rel="noopener">[Code]</a>
                     </div>
                 </div>
@@ -1172,11 +1184,6 @@
                     <div class="pub-venue"><span class="straight">Manuscript in preparation</span></div>
                 </div>
 
-                <div class="publication">
-                    <div class="pub-title">A theoretical probabilistic framework to consistently assess rockfall hazards</div>
-                    <div class="pub-authors"><strong>A. F. <span class="surname">Rossignol</span></strong>, R. <span class="surname">Martin</span>, M. <span class="surname">Marchelli</span>, N. <span class="surname">Eckert</span>, F. <span class="surname">Bourrier</span></div>
-                    <div class="pub-venue"><span class="straight">Manuscript in preparation</span></div>
-                </div>
 
                 <div class="publication">
                     <div class="pub-title">Consistent parameter estimation for Gaussian random fields with Matérn covariance on Euclidean spaces [0,&nbsp;1)<sup><span style="font-style: italic;">d</span></sup> with <span style="font-style: italic;">d</span>&nbsp;≥&nbsp;5 under fixed-domain asymptotics</div>
@@ -1205,9 +1212,16 @@
                     <div class="pub-authors"><strong>A. F. <span class="surname">Rossignol</span></strong>, S. <span class="surname">Wollrab</span></div>
                     <div class="pub-venue"><span class="straight">41st Annual Meeting of the German Limnological Society (DGL), Adlershof Science and Technology Park, Berlin (Germany), 14–18 September 2026</span></div>
                     <span class="pub-year">2026</span>
+                </div>
+
+                <div class="publication">
+                    <div class="pub-title">Les covariables non-observées dans les modèles de distribution d’espèce : conséquences inférentielles et solutions via les modèles de distribution conjointe</div>
+                    <div class="pub-authors"><strong>A. F. <span class="surname">Rossignol</span></strong>, F. <span class="surname">Gosselin</span></div>
+                    <div class="pub-venue"><span class="straight">Journée AppliBUGS, EDF, Palaiseau (France), 19 June 2026</span></div>
+                    <span class="pub-year">2026</span>
                     <div class="pub-links">
-                        <a href="#" class="pub-link" target="_blank" rel="noopener">[HAL]</a>
-                        <a href="#" class="pub-link" target="_blank" rel="noopener">[Slides]</a>
+                        <a href="https://hal.inrae.fr/hal-05874760v1" class="pub-link" target="_blank" rel="noopener">[HAL]</a>
+                        <a href="pdf/communications/Rossignol_%26_Gosselin_2026_Les_covariables_non-observ%C3%A9es_dans_les_mod%C3%A8les_de_distribution_d%E2%80%99esp%C3%A8ce_cons%C3%A9quences_inf%C3%A9rentielles_et_solutions_via_les_mod%C3%A8les_de_distribution_conjointe.pdf" class="pub-link" target="_blank" rel="noopener">[Slides]</a>
                     </div>
                 </div>
 
@@ -1223,6 +1237,16 @@
                 </div>
 
                 <div class="publication">
+                    <div class="pub-title">Dealing with Uncertainty in Effect Sizes for Meta-Analyses in Ecology Including Approaches for Cases with Missing Standard Deviations</div>
+                    <div class="pub-authors">K. <span class="surname">Bouaachra</span>, T. <span class="surname">Meziane</span>, S. <span class="surname">Hok</span>, <strong>A. F. <span class="surname">Rossignol</span></strong>, F. <span class="surname">Gosselin</span></div>
+                    <div class="pub-venue"><span class="straight">12th Meeting of the Thematic Network on Statistical Ecology (EcoStat), Grenoble (France), May 2026</span></div>
+                    <span class="pub-year">2026</span>
+                    <div class="pub-links">
+                        <a href="pdf/communications/Bouaachra_et_al_2026_Dealing_with_Uncertainty_in_Effect_Sizes_for_Meta-Analyses_in_Ecology.pdf" class="pub-link" target="_blank" rel="noopener">[Slides]</a>
+                    </div>
+                </div>
+
+                <div class="publication">
                     <div class="pub-title">Towards a novel quantitative approach for rockfall hazard assessment</div>
                     <div class="pub-authors"><strong>A. F. <span class="surname">Rossignol</span></strong>, R. <span class="surname">Martin</span>, F. <span class="surname">Bourrier</span></div>
                     <div class="pub-venue"><span class="straight">International Symposium on Landslides (ISL) 2024, Chambéry (France)</span></div>
@@ -1234,6 +1258,28 @@
                 </div>
 
                 <h3>Posters</h3>
+                <div class="publication">
+                    <div class="pub-title">Du bois mort pour des forêts vivantes ! Améliorations méthodologiques pour les modèles statistiques de distribution (conjointe) d'espèce(s) appliqués à l'étude des relations entre biodiversité saproxylique et métriques de bois mort en forêt française</div>
+                    <div class="pub-authors"><strong>A. F. <span class="surname">Rossignol</span></strong>, F. <span class="surname">Gosselin</span></div>
+                    <div class="pub-venue"><span class="straight">Journée des doctorants du MAASA – Prix de thèse du MAASA (1ère édition), Paris (France), September 2026</span></div>
+                    <span class="pub-year">2026</span>
+                    <div class="pub-links">
+                        <a href="https://hal.science/hal-05750947v1" class="pub-link" target="_blank" rel="noopener">[HAL]</a>
+                        <a href="pdf/communications/Rossignol_%26_Gosselin_Du_bois_mort_pour_des_for%C3%AAts_vivantes_%21.pdf" class="pub-link" target="_blank" rel="noopener">[Poster]</a>
+                    </div>
+                </div>
+
+                <div class="publication">
+                    <div class="pub-title">A Probabilistic Theoretical Framework to Consistently Assess Rockfall Hazard</div>
+                    <div class="pub-authors"><strong>A. F. <span class="surname">Rossignol</span></strong>, R. <span class="surname">Martin</span>, N. <span class="surname">Eckert</span>, F. <span class="surname">Bourrier</span></div>
+                    <div class="pub-venue"><span class="straight">RocExs 2026, Grenoble (France), July 2026</span></div>
+                    <span class="pub-year">2026</span>
+                    <div class="pub-links">
+                        <a href="https://hal.science/hal-05684469v1" class="pub-link" target="_blank" rel="noopener">[HAL]</a>
+                        <a href="pdf/communications/Rossignol_et_al_2026_A_Probabilistic_Theoretical_Framework_to_Consistently_Assess_Rockfall_Hazards.pdf" class="pub-link" target="_blank" rel="noopener">[Poster]</a>
+                    </div>
+                </div>
+
                 <div class="publication">
                     <div class="pub-title">Sinking vs. Buoyancy! Interspecific Competition for Light and Nutrient between Sinking and Buoyancy-Regulating Phytoplankton Species along a Stratified Water Column</div>
                     <div class="pub-authors"><strong>A. F. <span class="surname">Rossignol</span></strong>, S. <span class="surname">Wollrab</span></div>
@@ -1255,20 +1301,75 @@
             </div>
         </div>
 
+        <!-- Teaching Tab -->
+        <div id="teaching" class="tab-content">
+            <div class="cv-section">
+                <h2>Teaching</h2>
+
+                <h3>Courses</h3>
+                <div class="publication">
+                    <div class="pub-title">Course title</div>
+                    <div class="pub-authors">Lecturer · Level (Bachelor / Master)</div>
+                    <div class="pub-venue"><span class="straight">Institution, City (Country)</span></div>
+                    <span class="pub-year">2026</span>
+                    <div class="pub-links">
+                        <a href="#" class="pub-link" target="_blank" rel="noopener">[Syllabus]</a>
+                        <a href="#" class="pub-link" target="_blank" rel="noopener">[Slides]</a>
+                    </div>
+                </div>
+
+                <h3>Practicals &amp; Tutorials</h3>
+                <div class="publication">
+                    <div class="pub-title">Practical / tutorial title</div>
+                    <div class="pub-authors">Teaching assistant · Level (Bachelor / Master)</div>
+                    <div class="pub-venue"><span class="straight">Institution, City (Country)</span></div>
+                    <span class="pub-year">2026</span>
+                    <div class="pub-links">
+                        <a href="#" class="pub-link" target="_blank" rel="noopener">[Materials]</a>
+                    </div>
+                </div>
+
+                <h3>Workshops</h3>
+                <div class="publication">
+                    <div class="pub-title">Workshop title</div>
+                    <div class="pub-authors">Instructor</div>
+                    <div class="pub-venue"><span class="straight">Host institution or event, City (Country)</span></div>
+                    <span class="pub-year">2026</span>
+                    <div class="pub-links">
+                        <a href="#" class="pub-link" target="_blank" rel="noopener">[Materials]</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
         <!-- Packages Tab -->
         <div id="packages" class="tab-content">
             <div class="cv-section">
                 <h2>Packages</h2>
 
                 <h3 hidden>R Packages</h3>
-                <div class="publication" hidden>
+                <div class="publication">
                     <div class="pub-title">jsdmINLA</div>
                     <div class="pub-authors"><strong>A. F. <span class="surname">Rossignol</span></strong></div>
                     <div class="pub-venue"><span class="straight">R package for fitting Joint Species Distribution Models (JSDMs) with Integrated Nested Laplace Approximation (INLA).</span></div>
                     <div class="pub-links">
-                        <a href="#" class="pub-link" target="_blank" rel="noopener">[GitHub]</a>
-                        <a href="#" class="pub-link" target="_blank" rel="noopener">[CRAN]</a>
-                        <a href="#" class="pub-link" target="_blank" rel="noopener">[Docs]</a>
+                        <a href="https://github.com/arthur-f-rossignol/jsdmINLA" class="pub-link" target="_blank" rel="noopener">[GitHub]</a>
+                    </div>
+                </div>
+
+                <div class="publication">
+                    <div class="pub-title">galvm</div>
+                    <div class="pub-authors"><strong>A. F. <span class="surname">Rossignol</span></strong></div>
+                    <div class="pub-links">
+                        <a href="https://github.com/arthur-f-rossignol/galvm" class="pub-link" target="_blank" rel="noopener">[GitHub]</a>
+                    </div>
+                </div>
+
+                <div class="publication">
+                    <div class="pub-title">CHORUST</div>
+                    <div class="pub-authors"><strong>A. F. <span class="surname">Rossignol</span></strong></div>
+                    <div class="pub-links">
+                        <a href="https://github.com/arthur-f-rossignol/CHORUST" class="pub-link" target="_blank" rel="noopener">[GitHub]</a>
                     </div>
                 </div>
 
@@ -1356,7 +1457,7 @@
         <div class="container">
             <p>&copy;2026 Arthur F. <span class="surname">Rossignol</span>. All rights reserved.</p>
             <p style="margin-top: 0.5rem; font-size: 0.9rem;">Last updated: June 2026</p>
-            <p style="margin-top: 0.5rem; font-size: 0.8rem; opacity: 0.6;">Set in Inter · Built with HTML &amp; CSS</p>
+            <p style="margin-top: 0.5rem; font-size: 0.8rem; opacity: 0.6;">Set in EB Garamond · Built with HTML &amp; CSS</p>
         </div>
     </footer>
 
